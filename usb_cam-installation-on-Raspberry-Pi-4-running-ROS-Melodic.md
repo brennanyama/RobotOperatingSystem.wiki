@@ -16,11 +16,15 @@ vlc
 ```
 Then in the VLC window, navigate to `Media`>`Open Capture Device` (also Ctrl+C rather confusingly). A new `Open Media` window will open. Ensure you are in the `Capture Device` tab. Under `Capture Mode` select `Video Camera`. Under `Device Selection`>`Video Device Name`, select `/dev/video0`. Leave `Audio Device Name` blank, and `Video Standard` as `undefined`. Click `Play`, and the video stream from the USB camera should open in the original VLC window. 
 
-## 2.1. Understanding your video device name
-When you plug in a USB camera device into a Linux computer, it will instantiate as a video device. You can see all of your USB devices in terminal using:
+## 2.1. Understanding your video device name, driver, and other parameters
+You can view the names of all of your USB devices in terminal using:
 ```
 lsusb
 ```
-You can see all 
+By unplugging the device, running `lsusb`, plugging back in the device, and running `lsusb` again, you can determine which device name belongs to your USB camera by looking at which line changed. 
+
+When you plug in a USB camera device into a Linux computer, it will assign an appropriate drive to the device, and create a new driver "file" in the `/dev` directory. You can view this directory in terminal using:
 ```
-lsusb
+ls /dev
+```
+To interact with your device, you need to know the driver filename. In a similar fashion, you can figure this out by running `ls /dev`, plugging back in the device, and running `ls /dev` again. Generally speaking, the first UVC device you plug in will instantiate as `/video0`. Plugging in more devices without unplugging the original will create more numbered driver files `/video1`, `/video2`, `/video3`, etc...
