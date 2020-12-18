@@ -21,6 +21,22 @@ When you plug in any device to a Linux computer, it will assign an appropriate d
 ```
 ls /dev
 ```
-Generally, to interact with your USB camera, you need to know the specific filename of the driver associated with that device. You can determine this by unplugging the device, running `ls /dev`, plugging back in the device, running `ls /dev` again. Compare the difference between the two outputs to figure out which filename is assigned to your device. Generally speaking, the first USB camera you plug in will instantiate as `/video0` (unless your computer already has a built in webcam!). Plugging in more devices without unplugging the original will create more numbered driver files `/video1`, `/video2`, etc...
+Generally, to interact with your USB camera, you need to know the specific filename of the driver associated with that device. You can determine this by the process of eliminataion: unplug the device, and run `ls /dev`, then plug in the device and run `ls /dev` again, and look for the new device name in the output. Generally speaking, the first USB camera you plug in will instantiate as `/video0` (unless your computer already has a built in webcam!). Plugging in more devices without unplugging the original will create more numbered driver files `/video1`, `/video2`, etc...
 
 ## 2.2. Understanding specific parameters about your USB camera
+You can list all USB devices connected to your computer in terminal using:
+```
+lsusb
+```
+If you can't tell which device is your camera based on the name, use the process of elimination (unplug and run `lsusb`, then plug in and run `lsusb` again, looking for the change in the output). Look for the Bus and Device number associated with your device. Then to get details about the device in terminal use:
+```
+lsusb -s {$BUSNUMBER}:{$DEVICENUMBER} -v
+```
+This will tell you all of the possible settings for the camera. Look particularly for the field `VideoStreaming Interface Descriptor`, as this denotes a video device. There should be multiple listings for a single video device. The important considerations are: 
+* `wWidth`: the supported horizontal resolution
+* `wHeight`: the supported vertical resolution
+* `bDescriptorSubtype`: the supported `pixel_format` of the video device
+  * (FORMAT_UNCOMPRESSED): yuyv pixel format
+  * (FORMAT_MJEPG): mjpeg pixel format
+* `dwFrameInterval`: the supported frame interval (which can you to calculate framerate)
+  * This number is given as a period in [s E-7] (for some silly reason), e.g. 30 [fps] = 333333 [s E-7]; 60 [fps] = 166666 [s E-7]. You should choose a framerate that matches one of these values (in [fps]).
