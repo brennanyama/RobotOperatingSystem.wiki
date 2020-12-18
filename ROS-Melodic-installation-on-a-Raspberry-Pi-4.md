@@ -2,7 +2,7 @@
 Last update: 20201217
 
 ## 1. Hardware Setup
-* Raspberry Pi 4 Model B 8GB (PiShop.us link)
+* Raspberry Pi 4 Model B 8GB (4GB or 8GB version preferred)
 * A microSD card. Generally any model will do, preferably 128GB or greater and Class 10 or above.
   * [Here is information about SD card speeds benchmarked on Raspberry Pi](https://www.tomshardware.com/best-picks/raspberry-pi-microsd-cards).
   * [Here is information SD card speed ratings](https://www.sdcard.org/developers/overview/speed_class/).
