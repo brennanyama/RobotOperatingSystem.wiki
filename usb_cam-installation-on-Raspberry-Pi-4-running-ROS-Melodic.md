@@ -46,7 +46,7 @@ This will tell you all of the possible settings for the camera. Look particularl
 
 # 3. Installing usb_cam
 
-At the time of writing, the apt-get build for usb_cam did not work, so we will build from source, using `rosdep` to handle the dependencies. 
+At the time of writing, the apt-get build for usb_cam did not work, so we will need to build the package and its missing dependencies from source.
 
 Assuming that your catkin workspace directory is located in `~/Ros/Workspaces/` create a new catkin workspace. We will call this `Test_usb_cam_ws`:
 ```
@@ -57,7 +57,18 @@ Clone the usb_cam git repository to the `src` directory of your catkin workspace
 cd ~/Ros/Workspaces/Test_usb_cam_ws/src
 git clone https://github.com/ros-drivers/usb_cam
 ```
-Install package dependencies using `rosdep` (replace `{$ROSDISTRO}` with your ros distribution, e.g. `melodic`:
+Note that cloning a ROS package to your catkin workspace only includes the package files and not it's dependencies. To install the missing dependencies when building from source, you should always first try to use `rosdep`. `rosdep` attempts to install the missing dependencies for a package; however, this process does not always work. In this case, `rosdep` failed. Normally, this command would be:
 ```
 rosdep install --from-paths src/ --ignore-src --rosdistro {$ROSDISTRO}
+```
+Because `rosdep` failed, we need to install the missing dependencies manually. These missing packages can be installed to your local catkin workspace or to your ROS installation in /opt/ros/{$ROSDISTRO}/share; installing to your workspace will only affect packages in your catkin workspace and installing to /opt/ros will affect all packages. This process requires some amount of trial and error. This is the process that worked for our particular hardware setup.
+```
+cd ~/Ros/Workspaces/Test_usb_cam_ws/src
+git clone https://github.com/ros-perception/image_common
+git clone https://github.com/ros/common_msgs
+sudo apt-get install libyaml-cpp-dev
+sudo apt-get install libavcodec-dev
+sudo apt-get install libswscale-dev
+cd ~/Ros/Workspaces/Test_usb_cam_ws/
+catkin_make_isolated
 ```
