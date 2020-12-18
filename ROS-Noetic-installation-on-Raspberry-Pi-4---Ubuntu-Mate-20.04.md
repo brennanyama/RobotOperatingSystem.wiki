@@ -16,8 +16,8 @@ Last update: 20201218
 
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201216_raspberryPi4HardrwareSetup.jpg" width="600" class="centerImage">
 
-# 2. Ubuntu Mate 20.04 installation
-We will be installing ROS on top of Ubuntu Mate 20.04.
+# 2. Ubuntu Mate 20.04 (Focal) installation
+We will be installing ROS on top of Ubuntu Mate 20.04 (Focal).
 
 First, download the Ubuntu Mate 20.04 for ARM64 [from this link](https://ubuntu-mate.org/download/arm64/). You will also need a software for flashing the OS to the microSD card; we use the balenaEtcher software [from this link](https://www.balena.io/etcher/). Flash the downloaded Ubuntu 20.04 .iso file to the microSD card. Insert the microSD card into the Raspberry Pi and power it on by supplying power into the voltage regulator.
 
@@ -27,7 +27,7 @@ Run all initial setups of the OS, including setting timezone, password, wi-fi, d
 
 Overclocking will allow us to maximize computational performance from the Raspberry Pi; however, it comes at the cost of significantly higher power draw and heat output. Only do this if using the Raspberry Pi with a strong cooler and a good power supply (as previously described). Install using:
 ```
-sudo nano /boot/config.txt
+sudo nano /boot/firmware/config.txt
 ```
 Add the following text anywhere in the document (preferably at the beginning just after the header lines):
 ```
