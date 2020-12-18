@@ -1,4 +1,4 @@
-# ROS Noetic installation on Raspberry Pi 4 and Ubuntu Mate 20.04
+# ROS Noetic installation on Raspberry Pi 4 with Ubuntu Mate 20.04
 Last update: 20201218
 
 ## 1. Hardware Setup
