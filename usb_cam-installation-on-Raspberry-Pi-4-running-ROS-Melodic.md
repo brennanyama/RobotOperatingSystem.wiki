@@ -43,3 +43,21 @@ This will tell you all of the possible settings for the camera. Look particularl
 
 ## 2.3. USB camera serial number
 [Read about this here](https://github.com/riplaboratory/Kanaloa/tree/master/Documentation/Software/Ubuntu/PersistentNamesForUSB-SerialDevicesInUnix).
+
+# 3. Installing usb_cam
+
+At the time of writing, the apt-get build for usb_cam did not work, so we will build from source, using `rosdep` to handle the dependencies. 
+
+Assuming that your catkin workspace directory is located in `~/Ros/Workspaces/` create a new catkin workspace. We will call this `Test_usb_cam_ws`:
+```
+mkdir -p ~/Ros/Workspaces/Test_usb_cam_ws/src
+```
+Clone the usb_cam git repository to the `src` directory of your catkin workspace.
+```
+cd ~/Ros/Workspaces/Test_usb_cam_ws/src
+git clone https://github.com/ros-drivers/usb_cam
+```
+Install package dependencies using `rosdep`:
+```
+rosdep install --from-paths src/ --ignore-src --rosdistro indigo
+```
