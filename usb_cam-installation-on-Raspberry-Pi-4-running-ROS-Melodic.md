@@ -16,7 +16,7 @@ vlc
 ```
 Then in the VLC window, navigate to `Media`>`Open Capture Device` (also Ctrl+C rather confusingly). A new `Open Media` window will open. Ensure you are in the `Capture Device` tab. Under `Capture Mode` select `Video Camera`. Under `Device Selection`>`Video Device Name`, select `/dev/video0`. Leave `Audio Device Name` blank, and `Video Standard` as `undefined`. Click `Play`, and the video stream from the USB camera should open in the original VLC window. 
 
-## 2.1. USB camera driver finename
+## 2.1. USB camera driver filename
 When you plug in any device to a Linux computer, it will assign an appropriate driver to the device, and create a new driver "file" in the `/dev` directory. You can view this directory in terminal using:
 ```
 ls /dev
