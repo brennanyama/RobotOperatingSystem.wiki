@@ -57,7 +57,7 @@ Clone the usb_cam git repository to the `src` directory of your catkin workspace
 cd ~/Ros/Workspaces/Test_usb_cam_ws/src
 git clone https://github.com/ros-drivers/usb_cam
 ```
-Install package dependencies using `rosdep`:
+Install package dependencies using `rosdep` (replace `{$ROSDISTRO}` with your ros distribution, e.g. `melodic`:
 ```
-rosdep install --from-paths src/ --ignore-src --rosdistro indigo
+rosdep install --from-paths src/ --ignore-src --rosdistro {$ROSDISTRO}
 ```
