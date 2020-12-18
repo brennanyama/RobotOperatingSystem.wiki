@@ -16,14 +16,14 @@ vlc
 ```
 Then in the VLC window, navigate to `Media`>`Open Capture Device` (also Ctrl+C rather confusingly). A new `Open Media` window will open. Ensure you are in the `Capture Device` tab. Under `Capture Mode` select `Video Camera`. Under `Device Selection`>`Video Device Name`, select `/dev/video0`. Leave `Audio Device Name` blank, and `Video Standard` as `undefined`. Click `Play`, and the video stream from the USB camera should open in the original VLC window. 
 
-## 2.1. Understanding your USB camera driver finename
+## 2.1. USB camera driver finename
 When you plug in any device to a Linux computer, it will assign an appropriate driver to the device, and create a new driver "file" in the `/dev` directory. You can view this directory in terminal using:
 ```
 ls /dev
 ```
 Generally, to interact with your USB camera, you need to know the specific filename of the driver associated with that device. You can determine this by the process of eliminataion: unplug the device, and run `ls /dev`, then plug in the device and run `ls /dev` again, and look for the new device name in the output. Generally speaking, the first USB camera you plug in will instantiate as `/video0` (unless your computer already has a built in webcam!). Plugging in more devices without unplugging the original will create more numbered driver files `/video1`, `/video2`, etc...
 
-## 2.2. Understanding specific parameters about your USB camera
+## 2.2. USB camera parameters
 You can list all USB devices connected to your computer in terminal using:
 ```
 lsusb
@@ -40,3 +40,6 @@ This will tell you all of the possible settings for the camera. Look particularl
   * (FORMAT_MJEPG): mjpeg pixel format
 * `dwFrameInterval`: the supported frame interval (which can you to calculate framerate)
   * This number is given as a period in [s E-7] (for some silly reason), e.g. 30 [fps] = 333333 [s E-7]; 60 [fps] = 166666 [s E-7]. You should choose a framerate that matches one of these values (in [fps]).
+
+## 2.3. USB camera serial number
+[Read about this here](https://github.com/riplaboratory/Kanaloa/tree/master/Documentation/Software/Ubuntu/PersistentNamesForUSB-SerialDevicesInUnix).
