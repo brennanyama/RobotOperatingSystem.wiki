@@ -1,4 +1,4 @@
-# usb_cam installation on Raspberry Pi 4 + ROS Melodic + Raspberry Pi OS
+# usb_cam installation on Raspberry Pi 4 with ROS Melodic and Raspberry Pi OS
 
 Last update: 20201218
 
