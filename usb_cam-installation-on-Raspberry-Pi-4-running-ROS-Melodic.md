@@ -72,3 +72,16 @@ sudo apt-get install libswscale-dev
 cd ~/Ros/Workspaces/Test_usb_cam_ws/
 catkin_make_isolated
 ```
+This is all that's needed for usb_cam to run; however, it is advisable to also install the `image_view` package as well for testing purposes. Again, we will do this from source:
+```
+cd ~/Ros/Workspaces/Test_usb_cam_ws/src
+https://github.com/ros-perception/image_pipeline
+catkin_make_isolated
+```
+To test that the package works, we can run the example launch file included in the usb_cam package. Remember that we now need to source the setup.bash file in our local catkin workspace instead of the default one in `/opt/ros/...`:
+```
+source ~/Ros/Workspaces/Test_usb_cam_ws/devel/setup.bash
+roslaunch /home/pi/Ros/Workspaces/Test_usb_cam_ws/src/usb_cam/launch/usb_cam-test.launch
+```
+
+
