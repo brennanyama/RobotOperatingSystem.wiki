@@ -54,9 +54,9 @@ nmon
 ```
 Then type ‘c’ in the active terminal window to view CPU usage. 
 
-# 3. Install ROS Melodic
+# 3. ROS Melodic installation
 
-Following the installation instructions given on [this link](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi). Note that ROS repos often have very slow download speeds, so this can take some time. 
+Following the installation instructions given on [this link](http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi).
 
 Add the proper ROS repositories:
 ```
