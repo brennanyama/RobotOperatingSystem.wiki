@@ -1,4 +1,4 @@
-# Ros installation on a Raspberry Pi 4
+# ROS Melodic installation on a Raspberry Pi 4
 Last update: 20201217
 
 ## 1. Hardware Setup
