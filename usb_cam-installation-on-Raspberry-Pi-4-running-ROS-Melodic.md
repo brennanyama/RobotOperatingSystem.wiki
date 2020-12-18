@@ -7,7 +7,7 @@ Last update: 20201217
   * [This model was used in this walkthrough](https://www.amazon.com/Arducam-Distortion-Microphones-Windows-Android/dp/B0867CL876/)
   * Commercial off the shelf webcams should also work, [here is a non-comprehensive list of UVC-compliant webcams](https://en.wikipedia.org/wiki/List_of_USB_video_class_devices)
 
-# 2. Check that your USB camera
+# 2. Check that your USB camera works
 You could [follow these instructions](https://www.raspberrypi.org/documentation/usage/webcams/), but if you are running Raspberry Pi OS, you should already have VLC media player installed. VLC has the convenient ability to play from a capture device in real time. We will go with this route instead.
 
 First, plug in the USB camera. Open VLC media player:
