@@ -2,18 +2,20 @@
 
 Last update: 20201218
 
-**Important note:** At the time of writing, `usb_cam` can be built on ROS Melodic running on the Raspbeery Pi OS; however, the `image_view` package cannot be built. Therefore, we recommend using Ubuntu Mate until ROS support for Debian is improved.  
-
 # 1. Hardware setup
-* A Raspberry Pi 4 running ROS Melodic on top of Raspberry Pi OS
+* A Raspberry Pi 4 running ROS Noetic on top of Ubuntu Mate 20.04
 * Any USB Video Class (UVC) camera/webcam
   * [This model was used in this walkthrough](https://www.amazon.com/Arducam-Distortion-Microphones-Windows-Android/dp/B0867CL876/)
   * Commercial off the shelf webcams should also work, [here is a non-comprehensive list of UVC-compliant webcams](https://en.wikipedia.org/wiki/List_of_USB_video_class_devices)
 
 # 2. Check that your USB camera works
-You could [follow these instructions](https://www.raspberrypi.org/documentation/usage/webcams/), but if you are running Raspberry Pi OS, you should already have VLC media player installed. VLC has the convenient ability to play from a capture device in real time. We will go with this route instead.
+You could [follow these instructions](https://www.raspberrypi.org/documentation/usage/webcams/), but we will evlaulate the camera using VLC media player instead.
 
-First, plug in the USB camera. Open VLC media player:
+First install VLC media player:
+```
+sudo apt install vlc
+```
+Once fully installed, plug in the USB camera. Open VLC media player:
 ```
 vlc
 ```
@@ -49,37 +51,8 @@ This will tell you all of the possible settings for the camera. Look particularl
 
 # 3. Installing usb_cam
 
-At the time of writing, the apt-get build for usb_cam did not work, so we will need to build the package and its missing dependencies from source.
-
-Assuming that your catkin workspace directory is located in `~/Ros/Workspaces/` create a new catkin workspace. We will call this `Test_usb_cam_ws`:
+`usb_cam` has apt-get binaries, and is the preferred method of installation.
 ```
-mkdir -p ~/Ros/Workspaces/Test_usb_cam_ws/src
+sudo apt-get install ros-noetic-usb-cam
 ```
-Clone the usb_cam git repository to the `src` directory of your catkin workspace.
-```
-cd ~/Ros/Workspaces/Test_usb_cam_ws/src
-git clone https://github.com/ros-drivers/usb_cam
-```
-Note that cloning a ROS package to your catkin workspace only includes the package files and not it's dependencies. To install the missing dependencies when building from source, you should always first try to use `rosdep`. `rosdep` attempts to install the missing dependencies for a package; however, this process does not always work. In this case, `rosdep` failed. Normally, this command would be:
-```
-rosdep update
-rosdep install --from-paths src/ --ignore-src --rosdistro {$ROSDISTRO}
-```
-Because `rosdep` failed, we need to install the missing dependencies manually. These missing packages can be installed to your local catkin workspace or to your ROS installation in /opt/ros/{$ROSDISTRO}/share; installing to your workspace will only affect packages in your catkin workspace and installing to /opt/ros will affect all packages. This process requires some amount of trial and error. This is the process that worked for our particular hardware setup.
-```
-cd ~/Ros/Workspaces/Test_usb_cam_ws/src
-git clone https://github.com/ros-perception/image_common
-git clone https://github.com/ros/common_msgs
-sudo apt-get install libyaml-cpp-dev
-sudo apt-get install libavcodec-dev
-sudo apt-get install libswscale-dev
-cd ~/Ros/Workspaces/Test_usb_cam_ws/
-catkin_make_isolated
-```
-We were able to get this to build; however, this does not include the `image_view` package, which is not mandatory, but extremely useful for testing purposes. That said, we were unable to get the `image_view` package working, as too many of the dependencies were incompatible with Debian (on which Raspberry Pi OS).
-
-To test that the package works, we can run the example launch file included in the usb_cam package. Because the `image_view` package is not installed, you will need to remove the lines in the example launch file that launch the `image_view` package. Remember that we now need to source the setup.bash file in our local catkin workspace instead of the default one in `/opt/ros/...`:
-```
-source ~/Ros/Workspaces/Test_usb_cam_ws/devel/setup.bash
-roslaunch /home/pi/Ros/Workspaces/Test_usb_cam_ws/src/usb_cam/launch/usb_cam-test.launch
-```
+This installs the `usb_cam` package to your ROS installation directory in `/opt/ros/noetic/share/`; this makes it available to all catkin workspaces built on your computer.
