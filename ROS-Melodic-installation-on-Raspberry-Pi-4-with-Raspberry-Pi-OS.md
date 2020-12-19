@@ -15,7 +15,7 @@ Last update: 20201217
   * Note: if you do purchase a portable monitor, make sure that you pick one that supports display over HDMI or DisplayPort (the two modern display standards). Do not pick a monitor that uses “DisplayLink” (requires a Windows-only software driver that sends display over USB 3.0), and do not pick a monitor that only supports display over USB-C (the Raspberry Pi 4 has a USB-C port, but it is for charging only and does not support display output). Ideally this monitor should support display over HDMI and power via USB or some type of direct power input jack (like a barrel connector). We used both this one and this one.
 * A keyboard and mouse.
 
-<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201216_raspberryPi4HardrwareSetup.jpg" width="600" class="centerImage">
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201218_raspberryPi4HardwareSetup.jpg" width="600" class="centerImage">
 
 # 2. Raspberry Pi OS installation
 We will be installing ROS on top of the native Raspberry Pi OS. Note that previous versions of ROS only directly supported Ubuntu Mate for Raspberry Pi; however, ROS Melodic (and forward) now directly supports the native Raspberry Pi OS.
