@@ -62,3 +62,16 @@ sudo apt upgrade
 sudo apt-get update
 sudo apt-get upgrade
 ```
+Install ROS. This installs the full desktop version of ROS. Although The Raspberry Pi is not capable of running many of the packages in the full desktop version of ROS, installing the full version minimizes the chance of running into package dependency errors. If disk space is of significant concern, installing the bare bones version of ROS is an option.
+```
+sudo apt install ros-noetic-desktop-full
+```
+Remember that you must source your ROS `setup.bash` file for each new terminal instance:
+```
+source /opt/ros/noetic/setup.bash
+```
+Alternatively you can source ROS automatically via the `.bashrc`:
+```
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
