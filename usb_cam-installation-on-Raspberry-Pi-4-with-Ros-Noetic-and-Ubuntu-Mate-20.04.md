@@ -56,3 +56,22 @@ This will tell you all of the possible settings for the camera. Look particularl
 sudo apt-get install ros-noetic-usb-cam
 ```
 This installs the `usb_cam` package to your ROS installation directory in `/opt/ros/noetic/share/`; this makes it available to all catkin workspaces built on your computer.
+
+For good book keeping, let's create a new catkin workspace for testing the `usb_cam` node.
+```
+source /opt/ros/noetic/setup.bash
+mkdir -p ~/Ros/Workspaces/TestUsbCam_ws/src
+cd ~/Ros/Workspaces/TestUsbCam_ws
+catkin_make
+```
+This creates and builds a new catkin workspace called `TestUsbCam_ws` with no local packages, i.e. you can only use packages that are installed to `/opt/ros/noetic/share` (this is fine since we are only testing `usb_cam`)
+
+Next, let's create a launch file. We will start by copying the example launch file included with the `usb_cam` package to our `TestUsbCam_ws` workspace.
+```
+mkdir -p ~/Ros/Workspaces/TestUsbCam_ws/launch
+cp /opt/ros/noetic/share/usb_cam/launch/usb_cam-test.launch ~/Ros/Workspaces/TestUsbCam_ws/launch/usb_cam-test.launch
+```
+Edit the launch file, either by navigating to it in your file explorer or using terminal:
+```
+nano ~/Ros/Workspaces/TestUsbCam_ws/launch/usb_cam-test.launch
+```
