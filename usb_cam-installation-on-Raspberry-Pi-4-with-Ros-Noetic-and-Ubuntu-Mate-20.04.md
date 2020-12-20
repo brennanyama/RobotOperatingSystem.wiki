@@ -57,7 +57,9 @@ sudo apt-get install ros-noetic-usb-cam
 ```
 This installs the `usb_cam` package to your ROS installation directory in `/opt/ros/noetic/share/`; this makes it available to all catkin workspaces built on your computer.
 
-For good book keeping, let's create a new catkin workspace for testing the `usb_cam` node.
+## 3.1. Create a catkin workspace and launch file
+
+Let's create a new catkin workspace for testing the `usb_cam` node.
 ```
 source /opt/ros/noetic/setup.bash
 mkdir -p ~/Ros/Workspaces/TestUsbCam_ws/src
@@ -66,7 +68,7 @@ catkin_make
 ```
 This creates and builds a new catkin workspace called `TestUsbCam_ws` with no local packages, i.e. you can only use packages that are installed to `/opt/ros/noetic/share` (this is fine since we are only testing `usb_cam`)
 
-Next, let's create a launch file. We will start by copying the example launch file included with the `usb_cam` package to our `TestUsbCam_ws` workspace.
+Next, let's create a launch file. We will start by copying the example launch file included with the `usb_cam` package to our `TestUsbCam_ws` catkin workspace.
 ```
 mkdir -p ~/Ros/Workspaces/TestUsbCam_ws/launch
 cp /opt/ros/noetic/share/usb_cam/launch/usb_cam-test.launch ~/Ros/Workspaces/TestUsbCam_ws/launch/usb_cam-test.launch
@@ -75,3 +77,29 @@ Edit the launch file, either by navigating to it in your file explorer or using 
 ```
 nano ~/Ros/Workspaces/TestUsbCam_ws/launch/usb_cam-test.launch
 ```
+Replace the launch file with the following:
+```
+<launch>
+  <node name="usb_cam" pkg="usb_cam" type="usb_cam_node" output="screen" >
+    <param name="video_device" value="/dev/video0" />
+    <param name="image_width" value="1280" />
+    <param name="image_height" value="720" />
+    <param name="pixel_format" value="yuyv" />
+    <param name="framerate" value="30" />
+    <param name="autofocus" value="false" />
+    <param name="focus" value="0" />    
+    <param name="contrast" value="32" />
+    <param name="brightness" value="32" />
+    <param name="saturation" value="32" />
+    <param name="sharpness" value="22" />
+    <param name="focus" value="0" />    
+    <param name="camera_frame_id" value="usb_cam" />
+    <param name="io_method" value="mmap"/>
+  </node>
+  <node name="image_view" pkg="image_view" type="image_view" respawn="false" output="screen">
+    <remap from="image" to="/usb_cam/image_raw"/>
+    <param name="autosize" value="true" />
+  </node>
+</launch>
+```
+This will change the resolution to 1280x720 with a framerate of 30 fps. Note that many settings are explicitly set to their defaults for clarity; [you can read more about the `usb_cam` package parameters on its website](https://wiki.ros.org/usb_cam).
