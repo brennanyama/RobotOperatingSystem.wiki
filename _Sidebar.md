@@ -6,4 +6,5 @@
 </ul></details>
 <details><summary>ROS Package Installation</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/usb_cam-installation-on-Raspberry-Pi-4-with-ROS-Melodic-and-Raspberry-Pi-OS">usb_cam installation on Raspberry Pi 4 with ROS Melodic and Raspberry Pi OS</a></li>
+  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/usb_cam-installation-on-Raspberry-Pi-4-with-Ros-Noetic-and-Ubuntu-Mate-20.04">usb_cam installation on Raspberry Pi 4 with Ros Noetic and Ubuntu Mate 20.04</a></li>
 </ul></details>
