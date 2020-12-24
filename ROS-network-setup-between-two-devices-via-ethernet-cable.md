@@ -94,8 +94,4 @@ export ROS_MASTER_URI=http://10.10.10.1:11311
 export ROS_HOSTNAME=10.10.10.2
 ```
 
-Again, replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer B.
-
-
-
-
+Again, replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer B. 
