@@ -6,7 +6,10 @@ In this walkthrough, we will setup a ROS network between two computers connected
 
 
 ## 2. Network setup
-
+Install `openssh` on both computers:
+```
+sudo apt-get install openssh-server
+```
 Install `net_tools` on both computers:
 ```
 sudo apt install net-tools
