@@ -99,15 +99,35 @@ export ROS_HOSTNAME=10.10.10.2
 
 Again, replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer B. And again, this can be added to your `.bashrc` so that you do not need to type it in at the beginning of each terminal session.
 
-Start a ROS instance in your terminal session on computer A using:
-```
-roscore
-```
-
-This will start a minimal instance of ROS. Check that everything is running properly using `rostopic list`. You should see the output:
+Start a ROS instance in your terminal session on computer A using `roscore`. This will start a minimal instance of ROS. Check that everything is running properly using `rostopic list`. You should see the output:
 ```
 /rosout
 /rosout_agg
 ```
 
-Go back to your terminal session on computer B and type `rostopic list`. If everything is working properly, you should see the same output on computer B. This is because computer B can now read the topics published on computer A over the network. 
+Create a new topic called `\chatter` and publish the string message "Hello world!" to it.
+```
+rostopic pub /chatter std_msgs/String "Hello world!"
+``` 
+
+This will publish and latch the message to ROS. Publishing _and_ latching is important because latching keeps the last topic in memory for any subscribers that may come later (simply publishing will pushing the message and remove it from memory).
+
+Go back to your terminal instance on computer B and view all topics using `rostopic list`. This should output:
+```
+/chatter
+/rosout
+/rosout_agg
+```
+
+Note the new topic `/chatter` that we just created on computer A. To echo the topic enter:
+```
+rostopic echo /chatter
+```
+
+This should output:
+```
+data: "Hello World!"
+---
+```
+
+Feel free to continue playing with creating different ROS topics and publishing different messages to them. Anything that can be viewed on computer A should also be viewable on computer B!
