@@ -2,12 +2,12 @@
 
 In this walkthrough, we will setup a ROS network between two computers connected via ethernet cables. In subsequent walkthroughs we will incrementally add more complexity to the network. This walkthrough assumes that both computers are running Ubuntu.
 
-## 1. Hardware setup
+# 1. Hardware setup
 
 
-## 2. Network setup and SSH validation
+# 2. Network setup and SSH validation
 
-### 2.1. Software installation
+## 2.1. Software installation
 
 Install `openssh` on both computers:
 ```
@@ -19,7 +19,7 @@ Install `net_tools` on both computers:
 sudo apt install net-tools
 ```
 
-### 2.2. Find your MAC address
+## 2.2. Find your MAC address
 
 Find the MAC address of your computer by running:
 ```
@@ -28,7 +28,7 @@ ifconfig
 
 Typically the first device listed will be associated with your hardware MAC address. This is usually called `eth0` or `enp1s0`, but can be called something else. The MAC address will be of the form xx:xx:xx:xx:xx:xx (each 'x' could be a letter or a number). 
 
-### 2.3. Manually set the IPv4 address of each computer
+## 2.3. Manually set the IPv4 address of each computer
 
 On computer A, navigate to your Ubuntu network settings, and find the `IPv4` tab. This will be slightly different depending on your version of Ubuntu, but generally entails: Settings>Network, click on your wired connection, and open detailed settings of your wired connection. You should be presented with a window similar to this:
 
@@ -42,7 +42,7 @@ Click "Apply" or "Save" as appropriate. Ensure that the wired network is enabled
 
 Repeat this process on computer B; however, this time set the Address to `10.10.10.2` (keep the Netmask and Gateway settings the same as the previous step: `255.255.255.0` and blank, respectively).
 
-### 2.4. Test communication between computers
+## 2.4. Test communication between computers
 
 Computer A is now set to address `10.10.10.1` and computer B is now set to address `10.10.10.2`. First, let's test that computer A can ping itself. On computer A enter:
 ```
@@ -85,7 +85,7 @@ export ROS_MASTER_URI=http://10.10.10.1:11311
 export ROS_HOSTNAME=10.10.10.1
 ```
 
-Replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer A (if you already have this added to your `.bashrc` then this line is not needed).
+Replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer A (if you already have this added to your `.bashrc` then this line is not needed). This can be added to your `.bashrc` so that you do not need to type it in at the beginning of each terminal session.
 
 On computer B, start a new terminal instance and type:
 ```
@@ -94,4 +94,17 @@ export ROS_MASTER_URI=http://10.10.10.1:11311
 export ROS_HOSTNAME=10.10.10.2
 ```
 
-Again, replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer B. 
+Again, replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer B. And again, this can be added to your `.bashrc` so that you do not need to type it in at the beginning of each terminal session.
+
+Start a ROS instance in your terminal session on computer A using:
+```
+roscore
+```
+
+This will start a minimal instance of ROS. Check that everything is running properly using `rostopic list`. You should see the output:
+```
+/rosout
+/rosout_agg
+```
+
+Go back to your terminal session on computer B and type `rostopic list`. If everything is working properly, you should see the same output on computer B. This is because computer B can now read the topics published on computer A over the network. 
