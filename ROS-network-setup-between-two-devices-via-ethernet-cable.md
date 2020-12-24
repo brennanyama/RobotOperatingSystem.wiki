@@ -1,5 +1,7 @@
 # ROS network setup between two devices via ethernet cable
 
+Last update: 20201224
+
 In this walkthrough, we will setup a ROS network between two computers connected via ethernet cables. In subsequent walkthroughs we will incrementally add more complexity to the network. This walkthrough assumes that both computers are running Ubuntu.
 
 # 1. Hardware setup
