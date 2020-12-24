@@ -1,4 +1,6 @@
-[Wiki Homepage](https://github.com/brennanyama/RobotOperatingSystem/wiki)
+# [Wiki Homepage](https://github.com/brennanyama/RobotOperatingSystem/wiki)
+
+## Table of contents
 
 <details><summary>ROS Installation</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-Melodic-installation-on-Raspberry-Pi-4-with-Raspberry-Pi-OS">ROS Melodic installation on Raspberry Pi 4 with Raspberry Pi OS</a></li>
