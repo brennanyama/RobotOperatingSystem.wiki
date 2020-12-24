@@ -5,7 +5,7 @@ In this walkthrough, we will setup a ROS network between two computers connected
 ## 1. Hardware setup
 
 
-## 2. Network setup
+## 2. Network setup and SSH validation
 Install `openssh` on both computers:
 ```
 sudo apt-get install openssh-server
@@ -39,3 +39,13 @@ This should print successive successful ping messages. This tells us that comput
 ping 10.10.10.2
 ```
 This should also print successive successful ping messages. This tells us that computer A can correctly communicate with computer B. Repeat this process on computer B to validate bi-directional communication. 
+
+Finally test that you can open an SSH connection between the two computers. On computer A, enter:
+```
+ssh 10.10.10.2
+```
+The first time you open an SSH connection between two machines, SSH may ask you if you are sure you want to open the connection; type `yes` to continue. If the connection succeeds, terminal will prompt you to enter the password for computer B. Doing so should open a SSH connection between the two machines. 
+
+You should also repeat this process on computer B (this time using `ssh 10.10.10.1`).
+
+# 3. ROS network setup
