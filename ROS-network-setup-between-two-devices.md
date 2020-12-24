@@ -27,11 +27,11 @@ Click on the `IPv4` tab (circled red in above image). Change the IPv4 method fro
 
 Repeat this process on computer B; however, this time set the Address to `10.10.10.2` (keep the Netmask and Gateway settings the same as the previous step: `255.255.255.0` and blank, respectively).
 
-Computer A is now set to address `10.10.10.1` and computer B is now set to address `10.10.10.2`. On computer A, first test that the system can ping itself. Do this using:
+Computer A is now set to address `10.10.10.1` and computer B is now set to address `10.10.10.2`. On computer A (`10.10.10.1`), first test that the system can ping itself. Do this using:
 ```
 ping 10.10.10.1
 ```
-This should print successive successful ping messages. This tells us that computer A can correctly communicate with itself. Now test that that computer A can ping computer B using:
+This should print successive successful ping messages. This tells us that computer A can correctly communicate with itself. Now test that that computer A (`10.10.10.1`) can ping computer B (`10.10.10.2`) using:
 ```
 ping 10.10.10.2
 ```
