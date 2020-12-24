@@ -1,15 +1,7 @@
 # [Wiki Homepage](https://github.com/brennanyama/RobotOperatingSystem/wiki)
 
+ROS tutorials are great, but they are also bad. They attemt to teach users about the detailed elements of ROS usage while remaining agnostic to an actual use case. This makes them great as a reference for seasoned users, but poor for first time learners. These walkthroughs will take a different approach: identify a specific problem (use case), then walk through how ROS should be setup to solve that specific problem.
+
 ## Table of contents
 
-<details><summary>ROS Installation</summary><ul>
-  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-Melodic-installation-on-Raspberry-Pi-4-with-Raspberry-Pi-OS">ROS Melodic installation on Raspberry Pi 4 with Raspberry Pi OS</a></li>
-  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-Noetic-installation-on-Raspberry-Pi-4-with-Ubuntu-Mate-20.04">ROS Noetic installation on Raspberry Pi 4 with Ubuntu Mate 20.04</a></li>
-</ul></details>
-<details><summary>ROS Package Installation</summary><ul>
-  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/usb_cam-installation-on-Raspberry-Pi-4-with-ROS-Melodic-and-Raspberry-Pi-OS">usb_cam installation on Raspberry Pi 4 with ROS Melodic and Raspberry Pi OS</a></li>
-  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/usb_cam-installation-on-Raspberry-Pi-4-with-Ros-Noetic-and-Ubuntu-Mate-20.04">usb_cam installation on Raspberry Pi 4 with Ros Noetic and Ubuntu Mate 20.04</a></li>
-</ul></details>
-<details><summary>ROS Network Setup</summary><ul>
-  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-network-setup-between-two-devices-via-ethernet-cable">ROS network setup between two devices via ethernet cable</a></li>
-</ul></details>
+Use the sidebar ---> to explore the table of contents.
