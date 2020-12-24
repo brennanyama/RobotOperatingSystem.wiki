@@ -1,7 +1,7 @@
 # ROS Noetic installation on Raspberry Pi 4 with Ubuntu Mate 20.04
 Last update: 20201218
 
-## 1. Hardware Setup
+# 1. Hardware Setup
 * Raspberry Pi 4 Model B 8GB (4GB or 8GB version preferred)
 * A microSD card. Generally any model will do, preferably 128GB or greater and Class 10 or above.
   * [Here is information about SD card speeds benchmarked on Raspberry Pi](https://www.tomshardware.com/best-picks/raspberry-pi-microsd-cards).
