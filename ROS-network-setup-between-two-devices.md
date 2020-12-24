@@ -5,7 +5,7 @@ In this walkthrough, we will setup a ROS network between two computers connected
 ## 1. Hardware setup
 
 
-## 2. Software setup
+## 2. Network setup
 
 Install `net_tools` on both computers:
 ```
