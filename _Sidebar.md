@@ -3,6 +3,7 @@
 ## Table of contents
 
 <details><summary>ROS Installation</summary><ul>
+  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-distribution-compatibility-with-Ubuntu">ROS distribution compatibility with Ubuntu</a></li>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-Melodic-installation-on-Raspberry-Pi-4-with-Raspberry-Pi-OS">ROS Melodic installation on Raspberry Pi 4 with Raspberry Pi OS</a></li>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-Noetic-installation-on-Raspberry-Pi-4-with-Ubuntu-Mate-20.04">ROS Noetic installation on Raspberry Pi 4 with Ubuntu Mate 20.04</a></li>
 </ul></details>
