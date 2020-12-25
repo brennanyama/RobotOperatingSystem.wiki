@@ -17,13 +17,24 @@
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201218_raspberryPi4HardwareSetup.jpg" width="600" class="centerImage">
 
 # 2. Ubuntu Mate 20.04 (Focal) installation
+
+## 2.1. What is Ubuntu Mate? Why use Ubuntu mate over "vanilla" Ubuntu?
+
+Ubuntu Mate can be called a "[fork](https://en.wikipedia.org/wiki/Fork_(system_call)#:~:text=From%20Wikipedia%2C%20the%20free%20encyclopedia,and%20Single%20UNIX%20Specification%20standards.)" of the "vanilla" Ubuntu operating system maintained by Canonical Ltd. Ubuntu is an open source project, which means that its source code is freely available to distribute and reproduce. As a result there are many alternative distributions of Ubuntu (Ubuntu Mate is one of many).
+
+So why use Ubuntu Mate? Theoretically there is no compelling reason to use any particular Ubuntu distribution over another (in this case Ubuntu Mate over Ubuntu). That said for the Raspberry Pi, a single board computer based on the ARM instruction set, generally receives support later than the equivalent x86/AMD64 distribution. Historically Ubuntu Mate has been quicker to release a working port of Ubuntu with a working desktop environment on the Raspberry Pi and generally tends to have better support overall than the vanilla distribution of Ubuntu.
+
+At the time of writing, vanilla Ubuntu includes a LTS distribution of Server (no desktop environment) Ubuntu 20.04.1 for 32-bit (ARM32) and 64-bit (ARM64) Raspberry Pis; however, the Desktop version of vanilla Ubuntu 20.xx only has a short-term support release ARM32 and ARM64 ([link here](https://ubuntu.com/download/raspberry-pi)). Conversely, Ubuntu Mate includes Ubuntu 20.04.1 LTS for both ARM32 and ARM64. So if you desire a using a Raspbeery Pi (or ARM-based single board computer), Ubuntu Mate currently offers a LTS distribution whereas vanilla Ubuntu does not.
+
+## 2.2. Ubuntu Mate 20.04.1 installation
+
 We will be installing ROS on top of Ubuntu Mate 20.04 (Focal).
 
 First, download the Ubuntu Mate 20.04 for ARM64 [from this link](https://ubuntu-mate.org/download/arm64/). You will also need a software for flashing the OS to the microSD card; we use the balenaEtcher software [from this link](https://www.balena.io/etcher/). Flash the downloaded Ubuntu 20.04 .iso file to the microSD card. Insert the microSD card into the Raspberry Pi and power it on by supplying power into the voltage regulator.
 
 Run all initial setups of the OS, including setting timezone, password, wi-fi, display settings, and initial software updates (`apt-get update`, `apt-get upgrade`, `apt update`, `apt upgrade`).
 
-## 2.1. Optional: Overclock Raspberry Pi
+## 2.3. Optional: Overclock Raspberry Pi
 
 Overclocking will allow us to maximize computational performance from the Raspberry Pi; however, it comes at the cost of significantly higher power draw and heat output. Only do this if using the Raspberry Pi with a strong cooler and a good power supply (as previously described). Install using:
 ```
