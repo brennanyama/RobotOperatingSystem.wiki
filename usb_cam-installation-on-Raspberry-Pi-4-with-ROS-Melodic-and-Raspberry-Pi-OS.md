@@ -1,7 +1,5 @@
 # usb_cam installation on Raspberry Pi 4 with ROS Melodic and Raspberry Pi OS
 
-Last update: 20201218
-
 **Important note:** At the time of writing, `usb_cam` can be built on ROS Melodic running on the Raspbeery Pi OS; however, the `image_view` package cannot be built. Therefore, we recommend using Ubuntu Mate until ROS support for Debian is improved.  
 
 # 1. Hardware setup
