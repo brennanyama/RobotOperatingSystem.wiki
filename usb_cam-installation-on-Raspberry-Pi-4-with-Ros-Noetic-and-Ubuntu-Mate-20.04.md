@@ -1,5 +1,7 @@
 # usb_cam installation on Raspberry Pi 4 with Ros Noetic and Ubuntu Mate 20.04
 
+[`usb_cam` wiki can be found here](https://wiki.ros.org/usb_cam).
+
 # 1. Hardware setup
 * A Raspberry Pi 4 running ROS Noetic on top of Ubuntu Mate 20.04
 * Any USB Video Class (UVC) camera/webcam
