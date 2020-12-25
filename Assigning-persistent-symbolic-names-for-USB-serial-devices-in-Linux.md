@@ -1,5 +1,7 @@
 # Assigning persistent symbolic names for USB serial devices in Linux
 
+In this walkthrough, we assign persistent driver filenames to USB serial devices plugged into a Linux computer. Normally when plugging in a serial device, it is automatically assigned a driver in the /dev directory, e.g. `/dev/ttyUSB0`, `/dev/ttyACM1`, `/dev/video2` etc. This can be problematic with multiple USB devices, as the driver filenames are assigned in the order the device is detected by the OS; however, this ordering cannot always assumed to be the same, especially after a reboot. Thus, it is desirable to have persistent names assigned to the individual serial (the word 'serial' meaning a manufacturer part number and _not_ a serial-type communication standard) number of a USB device.
+
 Thank you to the following references:
 
    - [Michael Ludvig at HintShop](http://hintshop.ludvig.co.nz/show/persistent-names-usb-serial-devices/)
@@ -8,8 +10,6 @@ Thank you to the following references:
    - [Tayyar Guzel at Embedded Related](https://www.embeddedrelated.com/showarticle/1053.php)
    - [Daniel Drake at Reactivated](http://www.reactivated.net/writing_udev_rules.html)
    - [Team Kanaloa at Github](https://github.com/riplaboratory/Kanaloa/tree/master/Documentation/Software/Ubuntu/PersistentNamesForUSB-SerialDevicesInUnix)
-
-In this walkthrough, we assign persistent driver filenames to USB serial devices plugged into a Linux computer. Normally when plugging in a serial device, it is automatically assigned a driver in the /dev directory, e.g. `/dev/ttyUSB0`, `/dev/ttyACM1`, `/dev/video2` etc. This can be problematic with multiple USB devices, as the driver filenames are assigned in the order the device is detected by the OS; however, this ordering cannot always assumed to be the same, especially after a reboot. Thus, it is desirable to have persistent names assigned to the individual serial (the word 'serial' meaning a manufacturer part number and _not_ a serial-type communication standard) number of a USB device.
 
 # 1. Finding the Vendor ID, Product ID, and serial number of your USB-Serial device
 
