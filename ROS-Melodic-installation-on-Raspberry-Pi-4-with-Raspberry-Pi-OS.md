@@ -1,5 +1,4 @@
 # ROS Melodic installation on Raspberry Pi 4 with Raspberry Pi OS
-Last update: 20201217
 
 # 1. Hardware Setup
 * Raspberry Pi 4 Model B 8GB (4GB or 8GB version preferred)
