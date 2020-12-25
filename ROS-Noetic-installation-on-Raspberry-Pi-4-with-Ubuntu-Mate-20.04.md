@@ -1,5 +1,4 @@
 # ROS Noetic installation on Raspberry Pi 4 with Ubuntu Mate 20.04
-Last update: 20201218
 
 # 1. Hardware Setup
 * Raspberry Pi 4 Model B 8GB (4GB or 8GB version preferred)
