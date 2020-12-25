@@ -4,4 +4,4 @@
 
 ## Table of contents
 
-Use the sidebar ---> to explore the table of contents.
+Use the sidebar to explore the table of contents --->
