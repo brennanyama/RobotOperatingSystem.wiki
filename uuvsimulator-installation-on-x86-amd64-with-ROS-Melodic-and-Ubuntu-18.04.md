@@ -1,0 +1,1 @@
+# uuvsimulator installation on x86/amd64 with ROS Melodic and Ubuntu 18.04
