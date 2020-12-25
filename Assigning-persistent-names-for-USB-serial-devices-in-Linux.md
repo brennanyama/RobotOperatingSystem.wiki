@@ -36,7 +36,7 @@ udevadm info -a -n /dev/video1 | grep '{serial}' | head -n1
 
 The terminal should then display the serial number of your USB-serial device.  Hold on to this information.  
 
-2. Assigning persistent names
+# 2. Assigning persistent names
 
 At this point, you should have the Vendor ID, Product ID, and (optinally) the serial number of the device(s) you're interested in assigning a persistent name to.  To do this, we will create a `UDEV` ruleset for each of these new devices.  Your `UDEV` rules are usually scattered in many files in `/etc/udev/rules.d` (yes `rules.d` is a directory, __not__ a file).
 
