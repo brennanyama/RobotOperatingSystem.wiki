@@ -10,6 +10,19 @@ Install using:
 sudo apt install ros-{$ROSDISTRO}-uuv-simulator
 ```
 
-Currently uuvsimulator support `kinetic`, `lunar`, and `melodic` ROS distributions.
+Currently uuvsimulator support `kinetic`, `lunar`, and `melodic` ROS distributions. This was tested on ROS melodic.
 
+Create a new catkin workspace called `TestUuvSim_ws`. This assumes your catkin workspace is located in `~/Ros/Workspaces`.
+```
+mkdir -p ~/Ros/Workspaces/TestUuvSim_ws/src
+cd ~/Ros/Workspaces/TestUuvSim_ws/
+catkin_make
+```
 
+Clone the `rexrov2` package to the `src` directory and rebuild the workspace.
+```
+cd ~/Ros/Workspaces/TestUuvSim_ws/src
+git clone https://github.com/uuvsimulator/rexrov2.git
+cd ~/Ros/Workspaces/TestUuvSim_ws/
+catkin_make
+```
