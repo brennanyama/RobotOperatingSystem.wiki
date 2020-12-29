@@ -26,3 +26,12 @@ git clone https://github.com/uuvsimulator/rexrov2.git
 cd ~/Ros/Workspaces/TestUuvSim_ws/
 catkin_make
 ```
+
+2. Launch the simulator
+
+Source your setup.bash files. Note that your `/opt/ros/{$ROSDISTRO}/setup.bash` is probably already sourced in your `.bashrc`, if this is true, then the first line is not required (but won't hurt to include):
+```
+source /opt/ros/melodic/setup.bash
+source ~/Ros/Workspaces/TestUuvSim_ws/devel/setup.bash
+```
+
