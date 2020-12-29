@@ -1,6 +1,7 @@
 # uuvsimulator installation on x86/amd64 with ROS Melodic and Ubuntu 18.04
 
-Links to uuvsimulator [Github](https://github.com/uuvsimulator/uuv_simulator) and [documentation](https://uuvsimulator.github.io/packages/uuv_simulator/intro/).
+Link to uuvsimulator [Github](https://github.com/uuvsimulator/uuv_simulator) and [documentation](https://uuvsimulator.github.io/packages/uuv_simulator/intro/).
+Link to [REXROV2 vehicle for uuvsimulator](https://github.com/uuvsimulator/rexrov2)
 
 # 1. Installation
 
