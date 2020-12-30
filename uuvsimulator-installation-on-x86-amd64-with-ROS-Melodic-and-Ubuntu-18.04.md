@@ -3,6 +3,8 @@
 Link to uuvsimulator [Github](https://github.com/uuvsimulator/uuv_simulator) and [documentation](https://uuvsimulator.github.io/packages/uuv_simulator/intro/).
 Link to [REXROV2 vehicle for uuvsimulator](https://github.com/uuvsimulator/rexrov2)
 
+This was tested on an x86/ARM64 computer running Ubuntu 18.04 with ROS Melodic.
+
 # 1. Installation
 
 Install using:
@@ -32,7 +34,7 @@ catkin_make_isolated
 
 Source your setup.bash files. Note that your `/opt/ros/{$ROSDISTRO}/setup.bash` is probably already sourced in your `.bashrc`, if this is true, then the first line is not required (but won't hurt to include):
 ```
-source /opt/ros/melodic/setup.bash
+source /opt/ros/{$ROSDISTRO}/setup.bash
 source ~/Ros/Workspaces/TestUuvSim_ws/devel/setup.bash
 ```
 
