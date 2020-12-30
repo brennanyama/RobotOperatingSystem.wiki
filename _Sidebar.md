@@ -1,6 +1,6 @@
 # [Wiki Homepage](https://github.com/brennanyama/RobotOperatingSystem/wiki)
 
-## Table of contents> 
+## Table of contents
 
 <details><summary>ROS Installation</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-distribution-compatibility-with-Ubuntu">ROS distribution compatibility with Ubuntu</a></li>
