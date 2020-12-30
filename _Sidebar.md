@@ -9,6 +9,7 @@
 </ul></details>
 <details><summary>ROS Package Installation</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/usb_cam-installation-on-Raspberry-Pi-4-with-Ros-Noetic-and-Ubuntu-Mate-20.04">usb_cam installation on Raspberry Pi 4 with Ros Noetic and Ubuntu Mate 20.04</a></li>
+  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/uuvsimulator-installation-on-x86-amd64-with-ROS-Melodic-and-Ubuntu-18.04">uuvsimulator installation on x86/amd64 with ROS Melodic and Ubuntu 18.04</a></li>
 </ul></details>
 <details><summary>ROS Network Setup</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-network-setup-between-two-devices-via-ethernet-cable">ROS network setup between two devices via ethernet cable</a></li>
