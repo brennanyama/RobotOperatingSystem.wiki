@@ -35,7 +35,7 @@ Typically the first device listed will be associated with your hardware MAC addr
 
 ## 2.3. Manually set the IPv4 address of each computer
 
-On computer A, navigate to your Ubuntu network settings, and find the `IPv4` tab. This will be slightly different depending on your version of Ubuntu, but generally entails: Settings>Network, click on your wired connection, and open detailed settings of your wired connection. You should be presented with a window similar to this:
+To manually set your wired IPv4 address, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. You should be presented with a window similar to this:
 
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsDetails.png" width="500" class="centerImage">
 
