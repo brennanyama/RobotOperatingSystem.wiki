@@ -4,7 +4,7 @@ In this walkthrough, we will setup a ROS network between two computers connected
 
 # 1. Hardware setup
 
-In this walkthrough we have two Ubuntu computers running ROS. In our specific case, one computer runs ROS Melodic and the other is runs ROS Noetic; however, the distribution of ROS does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. Connect computer A to computer B directly using an ethernet cable.
+In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. Connect computer A to computer B directly using an ethernet cable.
 
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201224_rosComputerToComputerDirectEthernetConnection.jpg" width="600" class="centerImage">
 
