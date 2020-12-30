@@ -31,9 +31,9 @@ ifconfig
 
 Typically the first device listed will be associated with your hardware MAC address. This is usually called `eth0` or `enp1s0`, but can be called something else. The MAC address will be of the form xx:xx:xx:xx:xx:xx (each 'x' could be a letter or a number). Make note of the MAC address for both computers.
 
-## 2.3. Set both computers to DHCP mode (default)
+## 2.3. Set both computers to DHCP mode
 
-First, ensure that both computer A and computer B are set to DHCP mode. Computers are typically in DHCP mode by default, but if you followed a previous walkthough where the IPv4 address of your computer was set manually, then you will need to revert this setting back. To do this on Ubuntu, navigate to your Ubuntu network settings, and fund the `IPv4` tab. Click on it.
+First, ensure that both computer A and computer B are set to DHCP mode; DHCP allows the router to set the IPv4 address of the computer. Computers are typically in DHCP mode by default, but if you have ever set the IPv4 address of your computer manually, then you will need to revert this setting back. To do this on Ubuntu, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. You should be presented with a window similar to this:
 
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsDetails.png" width="600" class="centerImage">
 
