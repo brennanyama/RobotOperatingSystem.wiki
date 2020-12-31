@@ -71,13 +71,13 @@ Most routers will prompt you to change the login password when you login for the
 
 This step is not mandatory, but it is nice for good book keeping. As your fleet of robot systems grows, you will have a growing list of routers and network devices--giving each one a unique name will help you keep things organized. We recommend printing the unique router name on a label and physically sticking it to the router so you can identify it without needing to power it on and connect to it.
 
-<details><summary>The Netgear R6230 router name settings page looks like this.</summary><ul>
+<details><summary>To change your router name on the Netgar R6230, navigate to the "LAN Setup" page and look for the "Device Name" field. It will look like this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201231_netgearR6230LanSetupDeviceName.png" width="600" class="centerImage">
 </ul></details>
 
 ### 2.4.3. Change router IP address
 
-This step is strongly recommended, as keeping the default `192.168.1.1` IP address will get confusing in systems with multiple routers. You can pick any IP address you want; for our robot systems we use `10.10.10.x` since it is easy to remember and makes it obvious that this is not intended to be an internet device. We will set this router to `10.10.10.1`. 
+This step is strongly recommended, as keeping the default `192.168.1.1` IP address will get confusing in systems with multiple routers. You can pick any IP address you want; for our robot systems we use `10.10.10.x` since it is easy to remember and makes it obvious that this is not intended to be an internet device. We will set this router to `10.10.10.1`. We recommend printing the IP address of the router on a label and physically sticking it to the router so you can identify the IP without needing to power it on and connect to it.
 
 <details><summary>To change your router IP address on the Netgar R6230, navigate to the "LAN Setup" page, look for "LAN TCP/IP Setup", and then "IP Address". It will look like this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201231_netgearR6230LanSetupIpAddress.png" width="600" class="centerImage">
