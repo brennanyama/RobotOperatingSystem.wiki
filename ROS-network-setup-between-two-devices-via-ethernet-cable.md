@@ -6,7 +6,9 @@ In this walkthrough, we will setup a ROS network between two computers connected
 
 In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. Connect computer A to computer B directly using an ethernet cable.
 
+<details><summary>Connect computer A to computer B directly using an ethernet cable as shown in this image.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201224_rosComputerToComputerDirectEthernetConnection.jpg" width="600" class="centerImage">
+</ul></details>
 
 Note that older computers may require a crossover ethernet cable for direct cable connections; however, [most modern network devices can recognize when two devices are directly connected and no longer need a crossover cable](https://en.wikipedia.org/wiki/Ethernet_crossover_cable). If you want to connect more than two computers and/or devices directly via ethernet, you will need to use an ethernet switch; however, all of the same processes described in this walkthrough will be the same.
 
@@ -37,11 +39,15 @@ Typically the first device listed will be associated with your hardware MAC addr
 
 To manually set your wired IPv4 address, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. You should be presented with a window similar to this:
 
+<details><summary>You should be presented with a window similar to this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsDetails.png" width="500" class="centerImage">
+</ul></details>
 
 Click on the `IPv4` tab (circled red in above image). Change the IPv4 method from "Automatic (DHCP)" to "Manual". Then add a new address; set the Address to `10.10.10.1`, set the Netmask to `255.255.255.0`, and leave the Gateway blank. You may see the Netmask automatically change from `255.255.255.0` to `24`; this is fine. It should look similar to this:
 
+<details><summary>It should look similar to this:.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsIpv4Address.png" width="500" class="centerImage">
+</ul></details>
 
 Click "Apply" or "Save" as appropriate. Ensure that the wired network is enabled. 
 
