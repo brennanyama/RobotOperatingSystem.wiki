@@ -43,7 +43,7 @@ To do this on Ubuntu, navigate to your Ubuntu network settings, click on your wi
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsDetails.png" width="600" class="centerImage">
 </ul></details>
 
-<details><summary>Inside the `IPv4` tab, look for "IPv4 Method", check the box for "Automatic (DHCP)". It should look similar to this:</summary><ul>
+<details><summary>Inside the `IPv4` tab, look for "IPv4 Method", check the box for "Automatic (DHCP)". It should look similar to this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_ubuntuNetworkSettingsIpv4Dhcp.png" width="600" class="centerImage">
 </ul></details>
 
@@ -60,7 +60,7 @@ This is a list of the settings that we will configure in the following steps:
 * Router password (optional, but highly recommended)
 * Router name (optional)
 * Router IP Address (optional, but highly recommended)
-* DHCP addresses (mandatory)
+* Add computer DHCP addresses (mandatory)
 * Router Wi-Fi settings (optional)
 
 ### 2.4.1. Change router password
@@ -88,3 +88,7 @@ This step is strongly recommended, as keeping the default `192.168.1.1` IP addre
 </ul></details>
 
 Ensure that the router has ample time to process this setting change after clicking "Apply" (this can take a couple of minutes). You will need to reboot the wired connection on your computer after making this change.
+
+### 2.4.4. Add computer DHCP addresses to router (mandatory)
+
+This is the step where we configure the router to assign specific IP addresses to computers based on their MAC address. This is particularly important for the ROS Master computer, which must always have the same IP address so the other ROS nodes in the network know where the master is located. Other computers/nodes in the network do not necessarily need a specific IP for the ROS network to operate, but it is convenient for debugging issues in the network and good book keeping.
