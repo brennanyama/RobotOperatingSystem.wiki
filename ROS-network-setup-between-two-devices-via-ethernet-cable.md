@@ -53,7 +53,7 @@ Click "Apply" or "Save" as appropriate. Ensure that the wired network is enabled
 
 Repeat this process on computer B; however, this time set the Address to `10.10.10.2` (keep the Netmask and Gateway settings the same as the previous step: `255.255.255.0` and blank, respectively).
 
-## 2.4. Test communication between computers
+## 2.4. Validate communication between computers using `ping` and `ssh`
 
 Computer A is now set to address `10.10.10.1` and computer B is now set to address `10.10.10.2`. First, let's test that computer A can ping itself. On computer A enter:
 ```
