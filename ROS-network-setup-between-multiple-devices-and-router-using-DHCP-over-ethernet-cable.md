@@ -92,3 +92,25 @@ Ensure that the router has ample time to process this setting change after click
 ### 2.4.4. Add computer DHCP addresses to router (mandatory)
 
 This is the step where we configure the router to assign specific IP addresses to computers based on their MAC address. This is particularly important for the ROS Master computer, which must always have the same IP address so the other ROS nodes in the network know where the master is located. Other computers/nodes in the network do not necessarily need a specific IP for the ROS network to operate, but it is convenient for debugging issues in the network and good book keeping.
+
+<details><summary>To modify your DHCP settings, navigate to your LAN settings. On the Netgear R6230, the page looks like this.</summary><ul>
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230DhcpRange.png" width="600" class="centerImage">
+</ul></details>
+
+Note how the DHCP range is limited between `xx.xx.xx.2` to `xx.xx.xx.254` for this router. 
+
+<details><summary>Add a new device by clicking the "Add" button, you will be presented with a screen that looks like this.</summary><ul>
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230DhcpAddressReservation.png" width="600" class="centerImage">
+</ul></details>
+
+Note how the router will give you the device name and MAC address of any devices that are currently connected. If the device is not connected, you can get it by running `ifconfig` on Ubuntu (see section 2.2). Add the desired IP address of the device alongside the MAC address in their respective field. You can also add a custom device name (if you want something different than the default name). Click "Add" when complete.
+
+In our case, we added our ROS Master computer to IP address `10.10.10.2` and the second computer to IP address `10.10.10.3`. When you're back on the LAN Setup page, click "Apply" to apply your new settings. Reboot the wired LAN connection on all wired computers, and check that their IP address are appropirately assigned (using `ifconfig`).
+
+### 2.4.5. Change router Wi-Fi settings (optional)
+
+If you do not plan on using Wi-Fi, we recommend that you disable the Wi-Fi system of the router, as this could cause interference with other wireless systems onboard your robot. The method to disable Wi-Fi on each router is slighty different, but should be found under Wireless Settings.
+
+The Netgear R6230 router tested in this walkthough has a hardware button on the back of the router to disable Wi-Fi. 
+
+# 3.0 ROS Network setup
