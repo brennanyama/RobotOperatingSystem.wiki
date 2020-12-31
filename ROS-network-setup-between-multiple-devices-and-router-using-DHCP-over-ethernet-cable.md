@@ -93,7 +93,7 @@ This is the step where we configure the router to assign specific IP addresses t
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSettings.png" width="600" class="centerImage">
 </ul></details>
 
-Note how the DHCP range is limited between `xx.xx.xx.2` to `xx.xx.xx.254` for this router. 
+Note how the DHCP range is limited between `xx.xx.xx.2` to `xx.xx.xx.254` for this router (in many network configurations, the router takes the xx.xx.xx.1 slot).
 
 <details><summary>Add a new device by clicking the "Add" button, you will be presented with a screen that looks like this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230DhcpAddressReservation.png" width="600" class="centerImage">
