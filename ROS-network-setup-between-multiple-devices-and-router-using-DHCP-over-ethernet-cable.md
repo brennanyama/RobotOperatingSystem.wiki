@@ -96,7 +96,7 @@ This is the step where we configure the router to assign specific IP addresses t
 Note how the DHCP range is limited between `xx.xx.xx.2` to `xx.xx.xx.254` for this router. 
 
 <details><summary>Add a new device by clicking the "Add" button, you will be presented with a screen that looks like this.</summary><ul>
-<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSetup.png" width="600" class="centerImage">
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230DhcpAddressReservation.png" width="600" class="centerImage">
 </ul></details>
 
 Note how the router will give you the device name and MAC address of any devices that are currently connected. If the device is not connected, you can get it by running `ifconfig` on Ubuntu (see section 2.2). Add the desired IP address of the device alongside the MAC address in their respective field. You can also add a custom device name (if you want something different than the default name). Click "Add" when complete.
