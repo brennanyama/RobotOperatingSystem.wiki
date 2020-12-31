@@ -72,7 +72,7 @@ Most routers will prompt you to change the login password when you login for the
 This step is not mandatory, but it is nice for good book keeping. As your fleet of robot systems grows, you will have a growing list of routers and network devices--giving each one a unique name will help you keep things organized. We recommend printing the unique router name on a label and physically sticking it to the router so you can identify it without needing to power it on and connect to it.
 
 <details><summary>The Netgear R6230 router name settings page looks like this.</summary><ul>
-<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSetup.png" width="600" class="centerImage">
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSettings.png" width="600" class="centerImage">
 </ul></details>
 
 ### 2.4.3. Change router IP address
@@ -80,7 +80,7 @@ This step is not mandatory, but it is nice for good book keeping. As your fleet 
 This step is strongly recommended, as keeping the default `192.168.1.1` IP address will get confusing in systems with multiple routers. You can pick any IP address you want; for our robot systems we use `10.10.10.x` since it is easy to remember and makes it obvious that this is not intended to be an internet device. We will set this router to `10.10.10.1`. 
 
 <details><summary>The Netgear R6230 IP address settings page looks like this.</summary><ul>
-<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSetup.png" width="600" class="centerImage">
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSettings.png" width="600" class="centerImage">
 </ul></details>
 
 Ensure that the router has ample time to process this setting change after clicking "Apply" (this can take a couple of minutes). You will need to reboot the wired connection on your computer after making this change.
@@ -90,7 +90,7 @@ Ensure that the router has ample time to process this setting change after click
 This is the step where we configure the router to assign specific IP addresses to computers based on their MAC address. This is particularly important for the ROS Master computer, which must always have the same IP address so the other ROS nodes in the network know where the master is located. Other computers/nodes in the network do not necessarily need a specific IP for the ROS network to operate, but it is convenient for debugging issues in the network and good book keeping.
 
 <details><summary>To modify your DHCP settings, navigate to your LAN settings. On the Netgear R6230, the page looks like this.</summary><ul>
-<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSetup.png" width="600" class="centerImage">
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230LanSettings.png" width="600" class="centerImage">
 </ul></details>
 
 Note how the DHCP range is limited between `xx.xx.xx.2` to `xx.xx.xx.254` for this router. 
