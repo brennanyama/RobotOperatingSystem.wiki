@@ -6,7 +6,7 @@ In this walkthrough, we will setup a ROS network between computers connected to 
 
 In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. 
 
-<details><summary>Connect computer A and computer B to any LAN port on the back of the router using ethernet cables as shown in this image (click me).</summary><ul>
+<details><summary>Connect computer A and computer B to any LAN port on the back of the router using ethernet cables as shown in this image.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_rosComputerToRouterEthernetConnection.jpg" width="600" class="centerImage">
 </ul></details>
 
@@ -35,7 +35,11 @@ Typically the first device listed will be associated with your hardware MAC addr
 
 ## 2.3. Set both computers to DHCP mode
 
-<details><summary>First, ensure that both computer A and computer B are set to DHCP mode; DHCP allows the router to set the IPv4 address of the computer. Computers are typically in DHCP mode by default, but if you have ever set the IPv4 address of your computer manually, then you will need to revert this setting back. To do this on Ubuntu, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. You want to click on the `IPv4` tab, the window should look similar to this:</summary><ul>
+First, ensure that both computer A and computer B are set to DHCP mode; DHCP allows the router to set the IPv4 address of the computer. Computers are typically in DHCP mode by default, but if you have ever set the IPv4 address of your computer manually, then you will need to revert this setting back. 
+
+To do this on Ubuntu, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. 
+
+<details><summary>Click on the `IPv4` tab, the window should look similar to this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsDetails.png" width="600" class="centerImage">
 </ul></details>
 
@@ -63,7 +67,7 @@ This is a list of the settings that we will configure in the following steps:
 
 Most routers will prompt you to change the login password when you login for the first time. **Note that the router password is not the same thing as the Wi-Fi password** (the router username and password allows you to login to the router to change its internal settings whereas the Wi-Fi password lets you connect to the router network via Wi-Fi). Change the password to something secure. We recommend printing the username and the password on a label and physically sticking it to the router so the login credentials are never lost.
 
-<details><summary>The Netgear R6230 password settings page looks like this:</summary><ul>
+<details><summary>The Netgear R6230 password settings page looks like this.</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230PasswordSettings.png" width="600" class="centerImage">
 </ul></details>
 
@@ -71,4 +75,16 @@ Most routers will prompt you to change the login password when you login for the
 
 This step is not mandatory, but it is nice for good book keeping. As your fleet of robot systems grows, you will have a growing list of routers and network devices--giving each one a unique name will help you keep things organized. We recommend printing the unique router name on a label and physically sticking it to the router so you can identify it without needing to power it on and connect to it.
 
-In the Netgear backend settings, 
+<details><summary>The Netgear R6230 router name settings page looks like this.</summary><ul>
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230DeviceNameSettings.png" width="600" class="centerImage">
+</ul></details>
+
+### 2.4.3. Change router IP address
+
+This step is strongly recommended, as keeping the default `192.168.1.1` IP address will get confusing in systems with multiple routers. You can pick any IP address you want; for our robot systems we use `10.10.10.x` since it is easy to remember and makes it obvious that this is not intended to be an internet device. Beucause we generally reserve `10.10.10.0` through `10.10.10.19` for computing devices, we will set this router to `10.10.10.20`. 
+
+<details><summary>The Netgear R6230 IP address settings page looks like this.</summary><ul>
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230IpAddressSettings.png" width="600" class="centerImage">
+</ul></details>
+
+Ensure that the router has ample time to process this setting change after clicking "Apply" (this can take a couple of minutes). You will need to reboot the wired connection on your computer after making this change.
