@@ -13,6 +13,7 @@
 </ul></details>
 <details><summary>ROS Network Setup</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-network-setup-between-two-devices-via-ethernet-cable">ROS network setup between two devices via ethernet cable</a></li>
+  <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-network-setup-between-multiple-devices-and-router-using-DHCP-over-ethernet-cable">ROS network setup between multiple devices and router using DHCP over ethernet cable</a></li>
 </ul></details>
 <details><summary>Archive</summary><ul>
   <li><a href="https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-Melodic-installation-on-Raspberry-Pi-4-with-Raspberry-Pi-OS">ROS Melodic installation on Raspberry Pi 4 with Raspberry Pi OS</a></li>
