@@ -4,7 +4,9 @@ In this walkthrough, we will setup a ROS network between computers connected to 
 
 # 1. Hardware setup
 
-<details><summary>In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. Connect computer A to a LAN port on the router and connnect computer B to a different LAN port on the router (using an ethernet cable in both cases) as shown in this image:</summary><ul>
+In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. 
+
+<details><summary>Connect computer A and computer B to any LAN port on the back of the router using ethernet cables as shown in this image (click me).</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_rosComputerToRouterEthernetConnection.jpg" width="600" class="centerImage">
 </ul></details>
 
@@ -45,7 +47,7 @@ Click "Apply" or "Save" as appropriate. Ensure that the wired network is enabled
 
 ## 2.4. Login and configure router
 
-This step will look very different depending on the router brand and model; in this walkthrough, we use the NETGEAR R6230 router. To log into the router, open an internet browser on any computer and type in the IP address of the router. If the router has never been configured, then the default address `http://192.168.1.1`. If the router IP address has already been configured, then it will be `http://{&ROUTERIPV4ADDRESS}`.
+This step will look very different depending on the router brand and model; in this walkthrough, we use the NETGEAR R6230 router. To log into the router, open an internet browser on any computer and type in the IP address of the router. If the router has never been configured, then the default address `http://192.168.1.1`. If the router IP address has already been configured, then it will be `http://{$ROUTERIPV4ADDRESS}`.
 
 The router will then ask you for your username and password. If this is the initial configuration of the router, then you should use the default login credentials given on the user manual of the router. If you changed the username and/or password at any point, enter those.
 
@@ -61,10 +63,8 @@ This is a list of the settings that we will configure in the following steps:
 
 Most routers will prompt you to change the login password when you login for the first time. **Note that the router password is not the same thing as the Wi-Fi password** (the router username and password allows you to login to the router to change its internal settings whereas the Wi-Fi password lets you connect to the router network via Wi-Fi). Change the password to something secure. We recommend printing the username and the password on a label and physically sticking it to the router so the login credentials are never lost.
 
-In the Netgear backend settings you 
-
-<details><summary>ROS Installation</summary><ul>
-asdfasdf
+<details><summary>The Netgear R6230 password settings page looks like this:</summary><ul>
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_netgearR6230PasswordSettings.png" width="600" class="centerImage">
 </ul></details>
 
 ### 2.4.2. Change router name
