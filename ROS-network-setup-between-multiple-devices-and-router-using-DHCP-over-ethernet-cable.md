@@ -4,9 +4,9 @@ In this walkthrough, we will setup a ROS network between computers connected to 
 
 # 1. Hardware setup
 
-In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. Connect computer A to a LAN port on the router and connnect computer B to a different LAN port on the router (using an ethernet cable in both cases) as shown below. Make sure that you use a LAN (local area network) port and not the "Internet" port of the router.
-
+<details><summary>In this walkthough we have two Ubuntu computers running ROS. The specific ROS distribution does not matter since differing ROS distributions have no problem communicating with each other over a network. We will call the computer we want to use as the ROS Master computer A, and the second computer is called computer B. Connect computer A to a LAN port on the router and connnect computer B to a different LAN port on the router (using an ethernet cable in both cases) as shown in this image:</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_rosComputerToRouterEthernetConnection.jpg" width="600" class="centerImage">
+</ul></details>
 
 # 2. Network setup and SSH validation
 
@@ -33,14 +33,42 @@ Typically the first device listed will be associated with your hardware MAC addr
 
 ## 2.3. Set both computers to DHCP mode
 
-First, ensure that both computer A and computer B are set to DHCP mode; DHCP allows the router to set the IPv4 address of the computer. Computers are typically in DHCP mode by default, but if you have ever set the IPv4 address of your computer manually, then you will need to revert this setting back. To do this on Ubuntu, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. You should be presented with a window similar to this:
-
+<details><summary>First, ensure that both computer A and computer B are set to DHCP mode; DHCP allows the router to set the IPv4 address of the computer. Computers are typically in DHCP mode by default, but if you have ever set the IPv4 address of your computer manually, then you will need to revert this setting back. To do this on Ubuntu, navigate to your Ubuntu network settings, click on your wired connection, and open detailed settings of your wired connection. You want to click on the `IPv4` tab, the window should look similar to this:</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201223_ubuntuNetworkSettingsDetails.png" width="600" class="centerImage">
+</ul></details>
 
-Under `IPv4 Method`, check the box for `Automatic (DHCP). Note that this might look slightly different depending on your operating system.
-
+<details><summary>Inside the `IPv4` tab, look for "IPv4 Method", check the box for "Automatic (DHCP)". It should look similar to this:</summary><ul>
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201230_ubuntuNetworkSettingsIpv4Dhcp.png" width="600" class="centerImage">
+</ul></details>
 
 Click "Apply" or "Save" as appropriate. Ensure that the wired network is enabled. Do this for both computer A and computer B.
 
-## 2.2. Log into router to config
+## 2.4. Login and configure router
+
+This step will look very different depending on the router brand and model; in this walkthrough, we use the NETGEAR R6230 router. To log into the router, open an internet browser on any computer and type in the IP address of the router. If the router has never been configured, then the default address `http://192.168.1.1`. If the router IP address has already been configured, then it will be `http://{&ROUTERIPV4ADDRESS}`.
+
+The router will then ask you for your username and password. If this is the initial configuration of the router, then you should use the default login credentials given on the user manual of the router. If you changed the username and/or password at any point, enter those.
+
+This is a list of the settings that we will configure in the following steps:
+
+* Router password (optional, but highly recommended)
+* Router name (optional)
+* Router IP Address (optional, but highly recommended)
+* DHCP addresses (mandatory)
+* Router Wi-Fi settings (optional)
+
+### 2.4.1. Change router password
+
+Most routers will prompt you to change the login password when you login for the first time. **Note that the router password is not the same thing as the Wi-Fi password** (the router username and password allows you to login to the router to change its internal settings whereas the Wi-Fi password lets you connect to the router network via Wi-Fi). Change the password to something secure. We recommend printing the username and the password on a label and physically sticking it to the router so the login credentials are never lost.
+
+In the Netgear backend settings you 
+
+<details><summary>ROS Installation</summary><ul>
+asdfasdf
+</ul></details>
+
+### 2.4.2. Change router name
+
+This step is not mandatory, but it is nice for good book keeping. As your fleet of robot systems grows, you will have a growing list of routers and network devices--giving each one a unique name will help you keep things organized. We recommend printing the unique router name on a label and physically sticking it to the router so you can identify it without needing to power it on and connect to it.
+
+In the Netgear backend settings, 
