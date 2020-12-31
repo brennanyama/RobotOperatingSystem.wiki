@@ -11,10 +11,12 @@
   * Note: you could use the USB-C port to provide power to the Raspberry Pi 4 in a pinch; however, the Raspberry Pi 4 requires much more power than previous models, and we found that most USB-C chargers (even fast charge models capable of 3A down the 5V line) result in under-voltage warnings, even before overclocking. The best method of ensuring consistent power under load is an external 5V regulator directly to the 5V line of the Raspberry Pi; ensure the regulator outputs a clean signal and is capable of at least 5A.
 * A monitor (preferably a portable one for field work) with the appropriate display adapters and cables.
   * Note: the Raspberry Pi 4 uses a microHDMI (unlike older models which use the standard HDMI connector)
-  * Note: if you do purchase a portable monitor, make sure that you pick one that supports display over HDMI or DisplayPort (the two modern display standards). Do not pick a monitor that uses “DisplayLink” (requires a Windows-only software driver that sends display over USB 3.0), and do not pick a monitor that only supports display over USB-C (the Raspberry Pi 4 has a USB-C port, but it is for charging only and does not support display output). Ideally this monitor should support display over HDMI and power via USB or some type of direct power input jack (like a barrel connector). We used both this one and this one.
+  * Note: if you do purchase a portable monitor, make sure that you pick one that supports display over HDMI or DisplayPort (the two modern display standards). Do not pick a monitor that uses “DisplayLink” (requires a Windows-only software driver that sends display over USB 3.0), and do not pick a monitor that only supports display over USB-C (the Raspberry Pi 4 has a USB-C port, but it is for charging only and does not support display output). Ideally this monitor should support display over HDMI and power via USB or some type of direct power input jack (like a barrel connector).
 * A keyboard and mouse.
 
-<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201218_raspberryPi4HardwareSetup.jpg" width="600" class="centerImage">
+<details><summary>Here is an image of an example hardware setup.</summary><ul>
+<img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201218_raspberryPi4HardwareSetup.jpg" width="550" class="centerImage">
+</ul></details>
 
 # 2. Ubuntu Mate 20.04 (Focal) installation
 
