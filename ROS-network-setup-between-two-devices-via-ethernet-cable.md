@@ -8,7 +8,7 @@ In this walkthough we have two Ubuntu computers running ROS. The specific ROS di
 
 <img src="https://github.com/brennanyama/RobotOperatingSystem/blob/main/Documentation/Images/20201224_rosComputerToComputerDirectEthernetConnection.jpg" width="600" class="centerImage">
 
-Note that older computers may require a crossover ethernet cable for direct cable connections; however, [most modern network devices can recognize when two devices are directly connected and no longer need a crossover cable](https://en.wikipedia.org/wiki/Ethernet_crossover_cable). If you want to connect more than two computers and/or devices directly via ethernet, you will need to use an etheret switch; however, all of the same processes described in this walkthrough will be the same.
+Note that older computers may require a crossover ethernet cable for direct cable connections; however, [most modern network devices can recognize when two devices are directly connected and no longer need a crossover cable](https://en.wikipedia.org/wiki/Ethernet_crossover_cable). If you want to connect more than two computers and/or devices directly via ethernet, you will need to use an ethernet switch; however, all of the same processes described in this walkthrough will be the same.
 
 # 2. Network setup and SSH validation
 
