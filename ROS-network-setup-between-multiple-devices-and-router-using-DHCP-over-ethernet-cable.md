@@ -136,22 +136,20 @@ You should also repeat this process on computer B (this time using `ssh 10.10.10
 # 3.0 ROS Network setup
 
 To summarize, up to this point we have:
-* connected computer A and computer B to a router in DHCP mode at IP address 10.10.10.1
+* connected computer A and computer B to a router in DHCP mode at IP address `10.10.10.1`
 * configured the DHCP settings of the router to always set computer A to IP address `10.10.10.10` and computer B to IP address `10.10.10.11`
 * validated that computer A can ping computer B (and vice versa)
 * validated that computer A can open a SSH connection to computer B (and vice versa)
 
-[According to the ROS Network Setup walkthrough](http://wiki.ros.org/ROS/NetworkSetup), to connect multiple computers to a single ROS instance, ROS requires: (1) there must be complete, bi-directional connectivity between all pairs of machines, on all ports, and (2) each machine must advertise itself by a name that all other machines can resolve. We now fulfill both of these criteria.
+More details regarding the ROS network requirements and parameters are explained in our [first walkthrough for ROS network setup between two devices via ethernet cable](https://github.com/brennanyama/RobotOperatingSystem/wiki/ROS-network-setup-between-two-devices-via-ethernet-cable), and the [ROS Network Setup Tutorial](http://wiki.ros.org/ROS/NetworkSetup).
 
-Let's assume that we want computer A to serve as the ROS master node. For computer B to "join" a ROS instance running on computer A, we need to correctly configure the `ROS_MASTER_URI` and `ROS_HOSTNAME` on both computers. [According to the ROS Environment Variable walkthrough](http://wiki.ros.org/ROS/EnvironmentVariables) `ROS_MASTER_URI` is a required setting that tells nodes where they can locate the master and `ROS_HOSTNAME` is an environment variable that sets the declared network address of a ROS node. In short, `ROS_MASTER_URI` contains the network address of the ROS master computer and `ROS_HOSTNAME` contains the IPv4 address of the current computer.
-
-With this in mind, we want to set `ROS_MASTER_URI` of both computer A and computer B to the network address of computer A, and we want to set `ROS_HOSTNAME` to each computers respective IPv4 address (`10.10.10.1` for computer A and `10.10.10.2` for computer B).
+To configure computer A and computer B for the ROS network, we want to set `ROS_MASTER_URI` of both computer A and computer B to the network address of computer A, and we want to set `ROS_HOSTNAME` to each computers respective IPv4 address (`10.10.10.10` for computer A and `10.10.10.11` for computer B).
 
 On computer A, start a new terminal instance and type:
 ```
 source /opt/ros/{$ROSDISTRO}/setup.bash
-export ROS_MASTER_URI=http://10.10.10.1:11311
-export ROS_HOSTNAME=10.10.10.1
+export ROS_MASTER_URI=http://10.10.10.10:11311
+export ROS_HOSTNAME=10.10.10.10
 ```
 
 Replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer A. These terminal lines must be set for each new terminal instance. Advanced users will recognize that these lines can be added to your `~/.bashrc` file for convenience. 
@@ -159,8 +157,8 @@ Replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed o
 On computer B, start a new terminal instance and type:
 ```
 source /opt/ros/{$ROSDISTRO}/setup.bash
-export ROS_MASTER_URI=http://10.10.10.1:11311
-export ROS_HOSTNAME=10.10.10.2
+export ROS_MASTER_URI=http://10.10.10.10:11311
+export ROS_HOSTNAME=10.10.10.11
 ```
 
 Again, replacing `{$ROSDISTRO}` on the first line with the ROS distribution installed on computer B. Note that `ROS_MASTER_URI` remains the same, as that contains the address of the ROS master computer; however, the `ROS_HOSTNAME` is different, as this should contain the IP address of the current computer. These lines can be added to your `~/.bashrc` file for convenience. 
